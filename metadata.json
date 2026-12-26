@@ -1,0 +1,6 @@
+{
+  "name": "CampusBus — College Bus Management & Reservation System",
+  "description": "Full-stack bilingual (English/Hindi) college bus management, stop-to-route auto-assignment, physical seat reservation, capacity alerts, driver operations, route group messaging, and support portal with a C++ OOPM companion project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
